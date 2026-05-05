@@ -1,4 +1,4 @@
-# Cloud-Calculators
+ # Cloud-Calculators
 Cloud Calculator is a universal hub designed for daily precision. It features a comprehensive suite of tools including Age, BMI, Mortgage, and Tax calculators. The app simplifies complex math, health metrics, and financial planning into one intuitive interface, helping users save time and make informed decisions instantly.
 
 <img width="1503" height="862" alt="image" src="https://github.com/user-attachments/assets/21d1612e-be2f-4316-b92e-c2e018f34f2c" />
@@ -37,3 +37,23 @@ Unified History: (Optional) Keep track of your recent calculations across differ
 
 
 #### This application is built for anyone who values efficiency, providing a professional-grade calculation experience wrapped in a clean, modern aesthetic.
+
+
+---
+<p align="left">
+  <a href="https://kowser.online">
+    <img src="https://img.shields.io/badge/Website-FF6A00?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  <a href="https://www.facebook.com/kowser.monob.kongkal/">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+    <a href="https://wa.me/+8801703220977">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ahmed-kowser/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+    <a href="mailto:ahmedimteyajkowser@email.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
